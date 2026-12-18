@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------- */
+/* Design tokens — "building control room" theme                         */
+/* Dark instrumentation palette shared by the dashboard chrome and the    */
+/* live 3D twin viewer, so both halves of the app read as one product.    */
+/* ---------------------------------------------------------------------- */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+
+  /* Base surfaces, darkest to lightest */
+  --color-ink-950: #05090f;
+  --color-ink-900: #0a1420;
+  --color-ink-850: #0d1a29;
+  --color-ink-800: #101d2e;
+  --color-ink-700: #16283d;
+  --color-ink-600: #1e3a5f;
+  --color-ink-500: #2c4867;
+  --color-ink-400: #4a6580;
+
+  /* Primary accent — live / interactive state */
+  --color-signal-300: #7dd3fc;
+  --color-signal-400: #38bdf8;
+  --color-signal-500: #0ea5e9;
+  --color-signal-600: #0284c7;
+
+  /* Telemetry-status colors — reserved for meaning, not decoration */
+  --color-ok-400: #4ade80;
+  --color-ok-500: #22c55e;
+  --color-warn-400: #fbbf24;
+  --color-warn-500: #f59e0b;
+  --color-crit-400: #f87171;
+  --color-crit-500: #ef4444;
+
+  --animate-pulse-ring: pulse-ring 2.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  --animate-fade-in: fade-in 0.35s ease-out;
+}
+
+@keyframes pulse-ring {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 0 0 rgb(34 197 94 / 0.45);
+  }
+  50% {
+    opacity: 0.85;
+    box-shadow: 0 0 0 6px rgb(34 197 94 / 0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-ink-950 text-slate-200 font-sans antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -10%, rgb(56 189 248 / 0.08), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, rgb(34 197 94 / 0.05), transparent);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background: rgb(56 189 248 / 0.3);
+  }
+
+  button,
+  select,
+  input {
+    font: inherit;
+  }
+}
+
+@layer utilities {
+  /* Slim, theme-matched scrollbars for the tree / lists / chart areas */
+  .scrollbar-twin {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-ink-500) transparent;
+  }
+  .scrollbar-twin::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  .scrollbar-twin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .scrollbar-twin::-webkit-scrollbar-thumb {
+    background-color: var(--color-ink-500);
+    border-radius: 9999px;
+  }
+  .scrollbar-twin::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-ink-400);
+  }
+}

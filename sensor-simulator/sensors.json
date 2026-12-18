@@ -1,0 +1,146 @@
+{
+  "Room 308": {
+    "roomId": "6aba166979895e1b171f8936",
+    "temperature": "6aba166979895e1b171f8938",
+    "humidity": "6aba166979895e1b171f893a",
+    "occupancy": "6aba166979895e1b171f893d",
+    "energy": "6aba166979895e1b171f8940",
+    "appliances": [
+      {
+        "name": "Light 1",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8943",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f8945"
+        }
+      },
+      {
+        "name": "Light 2",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8948",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f894a"
+        }
+      },
+      {
+        "name": "Light 3",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f894d",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f894f"
+        }
+      },
+      {
+        "name": "Light 4",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8952",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f8954"
+        }
+      },
+      {
+        "name": "Light 5",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8957",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f8959"
+        }
+      },
+      {
+        "name": "Light 6",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f895c",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f895e"
+        }
+      },
+      {
+        "name": "Light 7",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8961",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f8963"
+        }
+      },
+      {
+        "name": "Light 8",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f8966",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f8968"
+        }
+      },
+      {
+        "name": "Light 9",
+        "type": "Light",
+        "sensorId": "6aba166979895e1b171f896b",
+        "settingSensorIds": {
+          "brightness": "6aba166979895e1b171f896d"
+        }
+      },
+      {
+        "name": "AC 1",
+        "type": "AC",
+        "sensorId": "6aba166979895e1b171f8970",
+        "settingSensorIds": {
+          "targetTemperature": "6aba166979895e1b171f8972",
+          "mode": "6aba166979895e1b171f8974"
+        }
+      },
+      {
+        "name": "AC 2",
+        "type": "AC",
+        "sensorId": "6aba166979895e1b171f8977",
+        "settingSensorIds": {
+          "targetTemperature": "6aba166979895e1b171f8979",
+          "mode": "6aba166979895e1b171f897b"
+        }
+      },
+      {
+        "name": "Fan 1",
+        "type": "Fan",
+        "sensorId": "6aba166979895e1b171f897e",
+        "settingSensorIds": {
+          "speed": "6aba166979895e1b171f8980"
+        }
+      },
+      {
+        "name": "Fan 2",
+        "type": "Fan",
+        "sensorId": "6aba166979895e1b171f8983",
+        "settingSensorIds": {
+          "speed": "6aba166979895e1b171f8985"
+        }
+      },
+      {
+        "name": "Fan 3",
+        "type": "Fan",
+        "sensorId": "6aba166979895e1b171f8988",
+        "settingSensorIds": {
+          "speed": "6aba166979895e1b171f898a"
+        }
+      },
+      {
+        "name": "TV",
+        "type": "TV",
+        "sensorId": "6aba166979895e1b171f898d",
+        "settingSensorIds": {}
+      },
+      {
+        "name": "Air Purifier",
+        "type": "Air Purifier",
+        "sensorId": "6aba166979895e1b171f8990",
+        "settingSensorIds": {}
+      },
+      {
+        "name": "CCTV Camera",
+        "type": "CCTV Camera",
+        "sensorId": "6aba166979895e1b171f8993",
+        "settingSensorIds": {
+          "rotation": "6aba166979895e1b171f8995"
+        }
+      }
+    ],
+    "deskCount": 20
+  }
+}
